@@ -57,7 +57,7 @@ Configuration requirements:
 
 - Furthermore, the extension will also consider COBOL Literal or COBOL Conditional Test artifacts for the creation of links, only if corresponding "Save cobol literal" and/or "Save cobol conditional test" options are selected:
 
-![Additional option to consider](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.linkmovedata/blob/0531c5513d524c7a0d88bce92628292fda5e90d7/MainframeAnalysisOptions2.png)
+![Additional option to consider](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.linkmovedata/blob/f2de47d8db25d4c98c0b2588c8ce67a247a1b845/MainframeAnalysisOptions2.png)
 
 <a name="Operation"></a>
 # Operation instructions
