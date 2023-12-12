@@ -31,7 +31,7 @@ When you need to track the flow of data resulting from MOVE statements inside a 
 # CAST AIP versions compatibility
 
 This extension is compatible with AIP versions 8.3.52 and above. 
-It requires com.castsoftware.mainframe extension version 1.1.3-funcrel or later.
+It requires com.castsoftware.mainframe extension version 1.2.2-funcrel or later.
 
 It relies on Extension SDK.
 
@@ -85,7 +85,7 @@ New links will be created.
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| Aw              | Cobol Data      | Cobol Data      |  Access-write link(s) between the source and the target Cobol Data item(s) involved in a MOVE statement |
+| Aw              | Cobol Data      | Cobol Data      |  Access-write link(s) between the source and the target Cobol Data item(s) involved in MOVE, ADD, SUBTRACT, MULTIPLY, DIVIDE, COMPUTE, SET, STRING, UNSTRING statements. |
 
 <a name="graphical"></a>
 ## Sample graphical view in Imaging
@@ -114,4 +114,4 @@ none
 * First published version, only supports MOVE statements.
 
 ## Version 1.0.4 Release Notes
-* Support of additional statements: in addition to MOVE, the extension now also processes ADD, SUBTRACT, MULTIPLY, DIVIDE, COMPUTE, SET, STRING, UNSTRING.
+* In addition to MOVE statements, the extension now also processes ADD, SUBTRACT, MULTIPLY, DIVIDE, COMPUTE, SET, STRING, UNSTRING.
