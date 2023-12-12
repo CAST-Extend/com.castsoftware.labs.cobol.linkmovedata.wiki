@@ -25,7 +25,7 @@ It will create Aw (Access-write) links between the source(s) and target(s) Cobol
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When you need to track the flow of data resulting from MOVE statements inside a COBOL program.
+When you need to track the flow of data resulting from those statements inside a COBOL program.
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
