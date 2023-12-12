@@ -20,8 +20,8 @@ The extension is published under GNU Lesser General Public License v2.1.
 
 <a name="introduction"></a>
 # Introduction 
-This extension helps better track the flow of data in a Cobol program by creating a link between the Cobol Data items involved in a MOVE statement.
-It will create an Aw (Access-write) link between the source and the target Cobol Data items.   
+This extension helps track the flow of data in a Cobol program by creating links between Cobol Data items involved in specific statements: MOVE, ADD, SUBTRACT, MULTIPLY, DIVIDE, COMPUTE, SET, STRING, UNSTRING.
+It will create Aw (Access-write) links between the source(s) and target(s) Cobol Data items involved in those statments.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -111,4 +111,7 @@ none
 # Release Notes
 
 ## Version 1.0.3 Release Notes
-* First published version   
+* First published version, only supports MOVE statements.
+
+## Version 1.0.4 Release Notes
+* Support of additional statements: in addition to MOVE, the extension now also processes ADD, SUBTRACT, MULTIPLY, DIVIDE, COMPUTE, SET, STRING, UNSTRING.
