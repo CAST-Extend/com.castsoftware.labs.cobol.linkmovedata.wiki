@@ -115,11 +115,12 @@ none
 # Release Notes
 
 ## Version 1.0.3 Release Notes
-* First published version, only supports MOVE statements.
+* First published version.
+* Covers MOVE statements and creates links between COBOL Data artifacts.
 
 ## Version 1.0.4 Release Notes
-* In addition to MOVE statements, the extension now also processes ADD, SUBTRACT, MULTIPLY, DIVIDE, COMPUTE, SET, STRING, UNSTRING.
-* COBOL Index, COBOL Literal and COBOL Conditional Test artifacts are now also considered for the creation of links, on top of COBOL Data.
+* The extension now covers MOVE, ADD, SUBTRACT, MULTIPLY, DIVIDE, COMPUTE, SET, STRING and UNSTRING statements.
+* COBOL Index, COBOL Literal and COBOL Conditional Test artifacts are now also considered for the creation of links, in addition to COBOL Data.
 
 ## Version 1.0.5 Release Notes
-* Bug fix: new source code required re-analysis to get processed
+* Fixed an issue in the processing of new source code
