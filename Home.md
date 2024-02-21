@@ -126,4 +126,4 @@ none
 * Fixed an issue in the processing of new source code
 
 ## Version 1.0.6 Release Notes
-* Fixed a code refresh issue when analysis a new version
+* Fixed a missing-link issue when analysis a new version of an application
