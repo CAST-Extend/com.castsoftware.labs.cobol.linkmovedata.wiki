@@ -127,3 +127,6 @@ none
 
 ## Version 1.0.6 Release Notes
 * Fixed a missing-link issue when analysis a new version of an application
+
+## Version 1.0.7 Release Notes
+* Improvement of GIVING/REMAINDER clauses handling
