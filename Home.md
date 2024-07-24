@@ -130,3 +130,6 @@ none
 
 ## Version 1.0.7 Release Notes
 * Improved handling of GIVING/REMAINDER clauses
+
+## Version 1.0.8 Release Notes
+* Added transaction handling to prevent locking condition
