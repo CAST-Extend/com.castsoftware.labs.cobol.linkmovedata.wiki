@@ -37,7 +37,7 @@ It  is compatible with AIP versions 8.3.52 and above.
 It requires com.castsoftware.mainframe extension version 1.2.2-funcrel or later.
 
 Starting from Mainframe Analyzer 1.4, this extension is not needed anymore. 
-As a replacement, just enable the new analyzer option "Sava data and links to sections/paragraphs and links to other data" to produce the same results.
+As a replacement and to produce the same results, uninstall the extension and enable the new Mainframe analysis option called "Sava data and links to sections/paragraphs and links to other data".
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
