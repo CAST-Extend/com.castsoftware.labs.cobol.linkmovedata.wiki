@@ -1,4 +1,5 @@
 Welcome to the com.castsoftware.labs.cobol.linkmovedata wiki!
+
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST Labs and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU Lesser General Public License v2.1.
 
@@ -30,10 +31,13 @@ When you need to track the flow of data resulting from those statements inside a
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with AIP versions 8.3.52 and above. 
+This extension relies on Extension SDK.
+
+It  is compatible with AIP versions 8.3.52 and above. 
 It requires com.castsoftware.mainframe extension version 1.2.2-funcrel or later.
 
-It relies on Extension SDK.
+Starting from Mainframe Analyzer 1.4, this extension is not needed anymore. 
+As a replacement, just enable the new analyzer option "Sava data and links to sections/paragraphs and links to other data" to produce the same results.
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
