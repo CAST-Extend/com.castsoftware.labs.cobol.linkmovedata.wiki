@@ -57,7 +57,7 @@ Once registered, this extension is integrated to the normal process of CAST Anal
 Configuration requirements: 
 - The "Save data and links to sections and paragraphs" option has to be selected in the Mainframe Analysis Configuration
 
-- Furthermore, the extension will also consider COBOL Literal or COBOL Conditional Test artifacts for the creation of links if the "Save cobol literal" and/or "Save cobol conditional test" options are selected:
+- Furthermore, the extension will also create links involving COBOL Literal and/or COBOL Conditional Test artifacts if the "Save cobol literal" and/or "Save cobol conditional test" options are selected:
 
 ![Additional option to consider](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.linkmovedata/blob/f2de47d8db25d4c98c0b2588c8ce67a247a1b845/MainframeAnalysisOptions2.png)
 
