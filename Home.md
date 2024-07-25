@@ -55,9 +55,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 Once registered, this extension is integrated to the normal process of CAST Analysis.  
 
 Configuration requirements: 
-- One of the "Save data..." option has to be selected in the Mainframe Analysis Configuration as highlighted in yellow on the drop-down list below
-
-![Required analysis option "Data to generate"](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.linkmovedata/blob/0531c5513d524c7a0d88bce92628292fda5e90d7/MainframeAnalysisOptions.png)
+- The "Save data and links to sections and paragraphs" option has to be selected in the Mainframe Analysis Configuration
 
 - Furthermore, the extension will also consider COBOL Literal or COBOL Conditional Test artifacts for the creation of links, only if the corresponding "Save cobol literal" and/or "Save cobol conditional test" options are selected:
 
