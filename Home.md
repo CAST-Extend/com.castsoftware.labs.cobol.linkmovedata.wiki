@@ -132,4 +132,4 @@ none
 * Improved handling of GIVING/REMAINDER clauses
 
 ## Version 1.0.8 Release Notes
-* Fix: prevent locking condition during source code import
+* Fix: prevent database locking condition during source code import
